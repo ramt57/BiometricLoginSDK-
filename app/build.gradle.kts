@@ -33,6 +33,7 @@ android {
 }
 
 dependencies {
+    implementation(project(":biometric-sdk"))
     implementation(libs.androidx.appcompat)
     implementation(libs.androidx.core.ktx)
     implementation(libs.material)

@@ -24,4 +24,5 @@ dependencyResolutionManagement {
 
 rootProject.name = "Biometric Login SDK"
 include(":app")
+include(":biometric-sdk")
  

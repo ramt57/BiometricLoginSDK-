@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.biometric.sdk.AndroidBiometricAuthenticatorTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-12-28T07:03:30.954Z" hostname="ramt57-Ubuntu-Personal-AMD" time="0.012">
+  <properties/>
+  <testcase name="user cancel maps to Cancelled" classname="com.biometric.sdk.AndroidBiometricAuthenticatorTest" time="0.001"/>
+  <testcase name="request rejects blank negativeButtonText when device credential disabled" classname="com.biometric.sdk.AndroidBiometricAuthenticatorTest" time="0.005"/>
+  <testcase name="request rejects blank title" classname="com.biometric.sdk.AndroidBiometricAuthenticatorTest" time="0.001"/>
+  <testcase name="lockout maps to LOCKOUT error" classname="com.biometric.sdk.AndroidBiometricAuthenticatorTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
