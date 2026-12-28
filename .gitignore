@@ -18,3 +18,11 @@ local.properties
 .specify/
 .agents/
 specs/
+
+# Multi-module build & Xcode artifacts
+build/
+out/
+*.log
+.env*
+DerivedData/
+*.swiftpm/
